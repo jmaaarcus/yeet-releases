@@ -1,0 +1,16 @@
+{
+  "version": "0.1.1",
+  "pub_date": "2026-12-31T02:06:05.302Z",
+  "notes": "The first public version of Yeet for Mac. Write LaTeX, browse files and figures, and compile on demand with MacTeX. Includes signed automatic updates.",
+  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.1/Yeet-0.1.1.dmg",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzBROUN5MXVKa2hEQVB5MFJHN3VPeitHV0lMVUQxcW5kOC9sVWJDRk92em12U1dOR1BQOFNlME8wS3FBK0RzbVNVNVBmak5PUGwyYjNpY1RtM2M5NWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyNzY1CWZpbGU6WWVldC0wLjEuMS5hcHAudGFyLmd6Cndja1NaTGZFdWFMZldnUjJ6T1NwR1RlRVFLZElQSzczSUxGK3RwU0RUcmV3eXo1Y0FDY3NkV2pTSjBTd29MVitDNUMzU3NRaVhEYlhTRldtU1JCM0RnPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.1/Yeet-0.1.1.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzBROUN5MXVKa2hEQVB5MFJHN3VPeitHV0lMVUQxcW5kOC9sVWJDRk92em12U1dOR1BQOFNlME8wS3FBK0RzbVNVNVBmak5PUGwyYjNpY1RtM2M5NWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyNzY1CWZpbGU6WWVldC0wLjEuMS5hcHAudGFyLmd6Cndja1NaTGZFdWFMZldnUjJ6T1NwR1RlRVFLZElQSzczSUxGK3RwU0RUcmV3eXo1Y0FDY3NkV2pTSjBTd29MVitDNUMzU3NRaVhEYlhTRldtU1JCM0RnPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.1/Yeet-0.1.1.app.tar.gz"
+    }
+  }
+}
