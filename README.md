@@ -1,6 +1,6 @@
 # Yeet for Mac
 
-[Download the latest release](https://github.com/jmaaarcus/yeet-releases/releases/latest) · [Source code](https://github.com/jmaaarcus/yeet-macos)
+[Download the latest release](https://github.com/jmaaarcus/yeet-releases/releases/latest)
 
 Yeet is a free LaTeX editor for macOS 13 or later. One download supports Apple silicon and Intel.
 

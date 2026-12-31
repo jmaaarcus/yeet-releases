@@ -1,16 +1,16 @@
 {
-  "version": "0.1.1",
-  "pub_date": "2026-12-31T02:06:05.302Z",
-  "notes": "The first public version of Yeet for Mac. Write LaTeX, browse files and figures, and compile on demand with MacTeX. Includes signed automatic updates.",
-  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.1/Yeet-0.1.1.dmg",
+  "version": "0.1.2",
+  "pub_date": "2026-12-31T04:51:09.093Z",
+  "notes": "Compile projects alongside large datasets. Find can be moved and remembers its position. PDF previews remember the page and zoom. Refreshed Settings and navigation.",
+  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.2/Yeet-0.1.2.dmg",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzBROUN5MXVKa2hEQVB5MFJHN3VPeitHV0lMVUQxcW5kOC9sVWJDRk92em12U1dOR1BQOFNlME8wS3FBK0RzbVNVNVBmak5PUGwyYjNpY1RtM2M5NWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyNzY1CWZpbGU6WWVldC0wLjEuMS5hcHAudGFyLmd6Cndja1NaTGZFdWFMZldnUjJ6T1NwR1RlRVFLZElQSzczSUxGK3RwU0RUcmV3eXo1Y0FDY3NkV2pTSjBTd29MVitDNUMzU3NRaVhEYlhTRldtU1JCM0RnPT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.1/Yeet-0.1.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILy9MdWVScS83elp5ak0wVmJKa0NBWW8xWGtidWJhRFN2eUxVZDhZbDUwS2xNdVdsdWJJUXZPQU9WNFl0K1FLZTNaZkR5alpBTVAxZnlKODMwQWpzL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyNjY4CWZpbGU6WWVldC0wLjEuMi5hcHAudGFyLmd6CklqQURHUFRHMDNFOHRHTWtlL20zTWtnYU1ZL0tzN29iL1A4cWMyNklJSG9jNE4vU1JIMHg2Nlp0R1VsK2x0WGpGRjN3TUtYQ0JYSDJ1QzRPWktaT0F3PT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.2/Yeet-0.1.2.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzBROUN5MXVKa2hEQVB5MFJHN3VPeitHV0lMVUQxcW5kOC9sVWJDRk92em12U1dOR1BQOFNlME8wS3FBK0RzbVNVNVBmak5PUGwyYjNpY1RtM2M5NWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyNzY1CWZpbGU6WWVldC0wLjEuMS5hcHAudGFyLmd6Cndja1NaTGZFdWFMZldnUjJ6T1NwR1RlRVFLZElQSzczSUxGK3RwU0RUcmV3eXo1Y0FDY3NkV2pTSjBTd29MVitDNUMzU3NRaVhEYlhTRldtU1JCM0RnPT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.1/Yeet-0.1.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILy9MdWVScS83elp5ak0wVmJKa0NBWW8xWGtidWJhRFN2eUxVZDhZbDUwS2xNdVdsdWJJUXZPQU9WNFl0K1FLZTNaZkR5alpBTVAxZnlKODMwQWpzL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyNjY4CWZpbGU6WWVldC0wLjEuMi5hcHAudGFyLmd6CklqQURHUFRHMDNFOHRHTWtlL20zTWtnYU1ZL0tzN29iL1A4cWMyNklJSG9jNE4vU1JIMHg2Nlp0R1VsK2x0WGpGRjN3TUtYQ0JYSDJ1QzRPWktaT0F3PT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.2/Yeet-0.1.2.app.tar.gz"
     }
   }
 }
