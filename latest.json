@@ -1,20 +1,20 @@
 {
-  "version": "0.1.4",
-  "pub_date": "2027-01-01T18:43:13.680Z",
-  "notes": "Find and replace across your project, choose your editor font and LaTeX distribution, and pan in any direction when zoomed in on a PDF or image.",
-  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.4/Yeet-0.1.4.dmg",
+  "version": "0.1.5",
+  "pub_date": "2027-01-01T19:05:42.742Z",
+  "notes": "Compile independent documents together with Shift+Command+Enter on Mac or Shift+Ctrl+Enter on Windows. Repeat builds can reuse the last PDF and SyncTeX data. Use Option or Alt with the usual compile shortcut for a clean build.",
+  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.5/Yeet-0.1.5.dmg",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFIL3dtVnBuWE9jcXZNazJEcDk1WmVVL3V1OEtHSjNyc05jRjhlaG5NYkJlTzdZQnRBVFhSYjc1bmhyWVNKODdGTTdpd1lTSlRJaEFLbElBTFc3aFBXYkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4OTkzCWZpbGU6WWVldC0wLjEuNC5hcHAudGFyLmd6CmYrNW1ERW9hZkVScVdRMkwyQktWZU51eWIwanR4ekZPUWpUVVZvQ1BoZDgyRjBOU3FJVi93Qmx4RGFKYUNsMllwQnFSc3NXN2RXK0hnMVZBV3A4K0J3PT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.4/Yeet-0.1.4.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzZzbUkzV0hSMTVpNXAwMmdkdnRvOU5QbituQWhoVGdwaHgyVk9qV29RbzJZRjV6aVl2NkRXTDJkU2ZtN3JGMjZjdk9uR0FlT2hib3M0b01VcWQ5bHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMwMzQyCWZpbGU6WWVldC0wLjEuNS5hcHAudGFyLmd6CkJTZ0djWVRQR0Y4dlQ2TVdnSUxWRlp4NzZZYURxVWpjd2RzZXJPSytPR2l6cFV4TE5ucUZJK2VHSkt5Q25pMFdqYTNCb3pxOUVYdUtvVEdKMC9hNENBPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.5/Yeet-0.1.5.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFIL3dtVnBuWE9jcXZNazJEcDk1WmVVL3V1OEtHSjNyc05jRjhlaG5NYkJlTzdZQnRBVFhSYjc1bmhyWVNKODdGTTdpd1lTSlRJaEFLbElBTFc3aFBXYkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4OTkzCWZpbGU6WWVldC0wLjEuNC5hcHAudGFyLmd6CmYrNW1ERW9hZkVScVdRMkwyQktWZU51eWIwanR4ekZPUWpUVVZvQ1BoZDgyRjBOU3FJVi93Qmx4RGFKYUNsMllwQnFSc3NXN2RXK0hnMVZBV3A4K0J3PT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.4/Yeet-0.1.4.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzZzbUkzV0hSMTVpNXAwMmdkdnRvOU5QbituQWhoVGdwaHgyVk9qV29RbzJZRjV6aVl2NkRXTDJkU2ZtN3JGMjZjdk9uR0FlT2hib3M0b01VcWQ5bHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMwMzQyCWZpbGU6WWVldC0wLjEuNS5hcHAudGFyLmd6CkJTZ0djWVRQR0Y4dlQ2TVdnSUxWRlp4NzZZYURxVWpjd2RzZXJPSytPR2l6cFV4TE5ucUZJK2VHSkt5Q25pMFdqYTNCb3pxOUVYdUtvVEdKMC9hNENBPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.5/Yeet-0.1.5.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzRtVUIvSTVkWjdhb0ZEZUE3cURZT3JRdHlVWjVrVHpYWmZ6czdHWEd3L1pDcG56bmh5WG5XNnQ0anVrYWNyZU9keXFwaWpVWTEwRmErUkNSb2huWGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI5MDA1CWZpbGU6WWVldC0wLjEuNC13aW5kb3dzLXg2NC1zZXR1cC5leGUKcGUrNTNrc3J4L3kyc2pnbmIrNktNV3FpdmJHMUVnUVh0Z1EvaTdVMkdUMmNMTU1ydjRCNUtBK1JEUkZjcUpSb0VjTzNERW1QRGdHWlROd0ZlVzNYQkE9PQo=",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.4/Yeet-0.1.4-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzJxY3JZZDREVFRTOWVId01ZK1BkdStVb2JiQkFJUzlDc2MrMEFZTkg0TUF6T3J3WjlzMnpTUGNMZVZGby90czJvam5tTDZEVm1ad09PSTdRRnpsYXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMwNTU4CWZpbGU6WWVldC0wLjEuNS13aW5kb3dzLXg2NC1zZXR1cC5leGUKN1R2NmRMR3hEcW8zQmtsdE05WjNHaEVuNnBJT09yRzhSYTBBa05Ta3NnYlV3U0F3bkdWMm1vVSt2cmplY0ZpOTJuNjJuazBOVzJQeG1QSlFRWE05RGc9PQo=",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.5/Yeet-0.1.5-windows-x64-setup.exe"
     }
   }
 }
