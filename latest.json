@@ -1,16 +1,20 @@
 {
-  "version": "0.1.2",
-  "pub_date": "2026-12-31T04:51:09.093Z",
-  "notes": "Compile projects alongside large datasets. Find can be moved and remembers its position. PDF previews remember the page and zoom. Refreshed Settings and navigation.",
-  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.2/Yeet-0.1.2.dmg",
+  "version": "0.1.3",
+  "pub_date": "2027-01-01T04:31:57.265Z",
+  "notes": "Restore project tabs and reading positions, complete LaTeX commands and delimiters, compile multiple documents, and follow files moved in your project.",
+  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.3/Yeet-0.1.3.dmg",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILy9MdWVScS83elp5ak0wVmJKa0NBWW8xWGtidWJhRFN2eUxVZDhZbDUwS2xNdVdsdWJJUXZPQU9WNFl0K1FLZTNaZkR5alpBTVAxZnlKODMwQWpzL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyNjY4CWZpbGU6WWVldC0wLjEuMi5hcHAudGFyLmd6CklqQURHUFRHMDNFOHRHTWtlL20zTWtnYU1ZL0tzN29iL1A4cWMyNklJSG9jNE4vU1JIMHg2Nlp0R1VsK2x0WGpGRjN3TUtYQ0JYSDJ1QzRPWktaT0F3PT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.2/Yeet-0.1.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFIL3hEWmtuSUZHQTd6MkU4cXlXQzJ1bVNNK25Nb0RjR3JzTDNwNVhJK0dQTlFUeGtPWG4yYzNDK1k3T3N0MG1YOFArb3MxUEdLNmtyMlV0T0JEWWQzb2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc3OTE3CWZpbGU6WWVldC0wLjEuMy5hcHAudGFyLmd6CjdDVWxxbVVuTUJaeHRGcjY2ME4vUjJyY1JBc1k4KzBHcWRTVXZDWkZKZFcwWDRTMk41U0lKNFAxYVlGOXNJVkZoUEJQSWxpcGlsTkFMbCt3cm11eERnPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.3/Yeet-0.1.3.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILy9MdWVScS83elp5ak0wVmJKa0NBWW8xWGtidWJhRFN2eUxVZDhZbDUwS2xNdVdsdWJJUXZPQU9WNFl0K1FLZTNaZkR5alpBTVAxZnlKODMwQWpzL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkyNjY4CWZpbGU6WWVldC0wLjEuMi5hcHAudGFyLmd6CklqQURHUFRHMDNFOHRHTWtlL20zTWtnYU1ZL0tzN29iL1A4cWMyNklJSG9jNE4vU1JIMHg2Nlp0R1VsK2x0WGpGRjN3TUtYQ0JYSDJ1QzRPWktaT0F3PT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.2/Yeet-0.1.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFIL3hEWmtuSUZHQTd6MkU4cXlXQzJ1bVNNK25Nb0RjR3JzTDNwNVhJK0dQTlFUeGtPWG4yYzNDK1k3T3N0MG1YOFArb3MxUEdLNmtyMlV0T0JEWWQzb2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc3OTE3CWZpbGU6WWVldC0wLjEuMy5hcHAudGFyLmd6CjdDVWxxbVVuTUJaeHRGcjY2ME4vUjJyY1JBc1k4KzBHcWRTVXZDWkZKZFcwWDRTMk41U0lKNFAxYVlGOXNJVkZoUEJQSWxpcGlsTkFMbCt3cm11eERnPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.3/Yeet-0.1.3.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzFNd2RVNVBPVnVtZWZpcDd0SFBUWjY1VkU5S0dHZmpUR1YyTE82TllEd2d5RWh6elcrOXlTVTFKWXpqTFRqN3ZxQWw4NEtYYkxyRTRhSEVNb2FBbmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc4NjA2CWZpbGU6WWVldC0wLjEuMy13aW5kb3dzLXg2NC1zZXR1cC5leGUKS2dscU9uY1MyL1MwZWF0SzB6TFcvVWtPaEE4QUFoNjZwM1Z5VEhkek9tRmd5UE1yRUVqeUJybDkrL3RKczNucFEyZkpoY1BNZDdCdFRhUWpNVzhKQnc9PQo=",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.3/Yeet-0.1.3-windows-x64-setup.exe"
     }
   }
 }
