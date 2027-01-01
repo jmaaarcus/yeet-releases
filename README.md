@@ -9,6 +9,8 @@ Yeet is a free LaTeX editor for Mac and Windows. You can write, save and browse 
 | macOS 13 or later on Apple silicon or Intel | Open the DMG and drag Yeet to Applications. | Install MacTeX and press ⌘ Return. |
 | Windows 10 or 11 x64 | Run the per-user setup EXE. | Install TeX Live with latexmk on PATH, restart Yeet and press Ctrl Enter. |
 
+Open **Settings → LaTeX distribution** to choose an installation and check which tools are available. If Yeet cannot find one, select **Unavailable** for installation instructions.
+
 ## Updates
 
 Yeet checks for updates daily. Open Settings to check manually. Downloads are verified against the updater key built into the app.
