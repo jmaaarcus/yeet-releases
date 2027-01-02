@@ -1,20 +1,20 @@
 {
-  "version": "0.1.6",
-  "pub_date": "2027-01-02T07:49:13.190Z",
-  "notes": "Use Tab to complete LaTeX commands and open an environment with its matching end. Typing the closing brace of a begin command also adds the end. Display math and paired delimiters now work when an input method commits the brackets separately.",
-  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.6/Yeet-0.1.6.dmg",
+  "version": "0.1.7",
+  "pub_date": "2027-01-02T13:23:37.064Z",
+  "notes": "Tab now completes commands while typing with an input method, recognizes project macros, and advances through existing arguments. Yeet reuses single and double math delimiters and handles nested brackets without duplicating their closers.",
+  "download": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.7/Yeet-0.1.7.dmg",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzRjQzNXcWtsMkF1UEFwall0NnArL1VrTXlqVFFmM0RZLzNlcDJSVVplSVNXYmtLV3ZJeTlMbmtCTm9NOHJjeWZhWnJoNmtoUlJ1QTh1dHc4enF4dkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2MTUzCWZpbGU6WWVldC0wLjEuNi5hcHAudGFyLmd6CkNmTzMrUWxMUU0rVmQ4NHVQVHBKTzhoQU5Vb0lFM1czbG9McWFkRkh3Qy9ubXZ1UmlmZUNMUHNOZ2NVUk1iL3NUTkN2bEs2RGs4S3EzM21aaDJhZ0RRPT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.6/Yeet-0.1.6.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzdMSGFDd2s0RHVSbVdiSFdpR3ZIUlh1M1F1cnRPL2ZkS3VNM0JFbXk5bWpxRnZ3TmU5RzdnRmptQTdvVjhGcTZHVjJiemdLM2ZOUm1XYnBnVEhVUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2MjE2CWZpbGU6WWVldC0wLjEuNy5hcHAudGFyLmd6Ck5PVFkydU5YTHczemcvOXZoSEtVWjc2NVk4Y0gxcFRTWEYycmNrcjJmOUlGZldUcHZRQXFDOXpvbTY5aEVSZnQrcTBvTGc2R0I4dlhRNWJpUUZtM0NnPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.7/Yeet-0.1.7.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzRjQzNXcWtsMkF1UEFwall0NnArL1VrTXlqVFFmM0RZLzNlcDJSVVplSVNXYmtLV3ZJeTlMbmtCTm9NOHJjeWZhWnJoNmtoUlJ1QTh1dHc4enF4dkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2MTUzCWZpbGU6WWVldC0wLjEuNi5hcHAudGFyLmd6CkNmTzMrUWxMUU0rVmQ4NHVQVHBKTzhoQU5Vb0lFM1czbG9McWFkRkh3Qy9ubXZ1UmlmZUNMUHNOZ2NVUk1iL3NUTkN2bEs2RGs4S3EzM21aaDJhZ0RRPT0K",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.6/Yeet-0.1.6.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILzdMSGFDd2s0RHVSbVdiSFdpR3ZIUlh1M1F1cnRPL2ZkS3VNM0JFbXk5bWpxRnZ3TmU5RzdnRmptQTdvVjhGcTZHVjJiemdLM2ZOUm1XYnBnVEhVUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2MjE2CWZpbGU6WWVldC0wLjEuNy5hcHAudGFyLmd6Ck5PVFkydU5YTHczemcvOXZoSEtVWjc2NVk4Y0gxcFRTWEYycmNrcjJmOUlGZldUcHZRQXFDOXpvbTY5aEVSZnQrcTBvTGc2R0I4dlhRNWJpUUZtM0NnPT0K",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.7/Yeet-0.1.7.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFIL3pQc1VVMm41anlzaGt0Y3A1VTdDRzRSakt2KzdMTXVrZk1QZlF6b0EvcUEvREVWZDE4L3RlaGJObG1oOEg2NEEra2lBdmZVWnZONGlQMnl2bHBkcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc4NjU4CWZpbGU6WWVldC0wLjEuNi13aW5kb3dzLXg2NC1zZXR1cC5leGUKQ2JOcHhkblo0M3JWS0toTFJnZ3NWeGd6dmJBNUVvakg2ejFTViszY0JMRUt6eVVORDVWenlzZkppN3RiOHkyR0RVeHJiWk9Wc0VrYno4RW81V3VWRGc9PQo=",
-      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.6/Yeet-0.1.6-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxxSXhrdzFILytmdnpPeGFscTIvdzFvUVBPZHpuRXNUd3A0YXQwaHRucUw0QTgwcEJzTWhDV1FxeVNXa2JsdDhSdGcyWWt4OTFkK3ZwN1lDSUoxT1dETVQzSFpyNUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2NjAwCWZpbGU6WWVldC0wLjEuNy13aW5kb3dzLXg2NC1zZXR1cC5leGUKV3d1KzZIaG5JUG1GS011VmNuVjhHMDYwanNRS3JwakxOZEJDQWN0bzdUM3NIaDdQaUZHdHExUUJQN0hsb3NhOE5SWXF3Q2djRVlSaTQxTVpxSVpLREE9PQo=",
+      "url": "https://github.com/jmaaarcus/yeet-releases/releases/download/v0.1.7/Yeet-0.1.7-windows-x64-setup.exe"
     }
   }
 }
